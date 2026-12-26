@@ -1,0 +1,20 @@
+NETWORK INTRUSION DETECTION SYSTEM
+CODSOFT TASK 4
+
+1. Objective:
+To detect suspicious network activities using a simple Python program.
+
+2. Tools Used:
+- Python
+- Visual Studio Code
+
+3. Detection Events:
+- Multiple failed login attempts
+- Unknown device connection
+- Unusual network traffic
+
+4. Alerts:
+The program displays an alert when suspicious activity is detected.
+
+5. Conclusion:
+This project demonstrates the basic working of a Network Intrusion Detection System using sample events.
